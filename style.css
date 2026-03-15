@@ -1,0 +1,86 @@
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background: linear-gradient(-45deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+background-size:400% 400%;
+animation:gradient 10s ease infinite;
+height:100vh;
+color:white;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.container{
+padding-top:80px;
+}
+
+h1{
+font-size:60px;
+}
+
+#friendName{
+font-size:35px;
+margin-top:-10px;
+}
+
+.message{
+font-size:20px;
+width:60%;
+margin:auto;
+}
+
+button{
+margin-top:30px;
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:#ff4081;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#e91e63;
+}
+
+.cake{
+font-size:100px;
+margin-top:20px;
+animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+}
+
+.hidden{
+display:none;
+margin-top:30px;
+}
+
+.balloons span{
+font-size:40px;
+position:absolute;
+bottom:-100px;
+animation:float 10s infinite;
+}
+
+.balloons span:nth-child(1){left:10%;}
+.balloons span:nth-child(2){left:30%;animation-delay:2s;}
+.balloons span:nth-child(3){left:50%;animation-delay:4s;}
+.balloons span:nth-child(4){left:70%;animation-delay:6s;}
+.balloons span:nth-child(5){left:90%;animation-delay:8s;}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-110vh);}
+}
